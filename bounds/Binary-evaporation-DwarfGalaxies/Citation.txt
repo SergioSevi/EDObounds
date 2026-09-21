@@ -1,0 +1,12 @@
+#Fig.3 in ArXiv:2607.03138
+#Effect of EDOs on the evaporation of wide binaries in ultra-faint dwarf galaxies
+
+@article{Olea-Romacho:2026pgn,
+    author = "Olea-Romacho, Mar{\'\i}a Olalla",
+    title = "{Wide binaries in ultra-faint dwarf galaxies as a probe of extended dark objects}",
+    eprint = "2607.18185",
+    archivePrefix = "arXiv",
+    primaryClass = "hep-ph",
+    month = "7",
+    year = "2026"
+}
