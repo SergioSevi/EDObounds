@@ -1,8 +1,10 @@
 # List of bounds:
 
-- **Binary evaporation** - Constraints from the disruption of Gaia wide binaries by EDOs over 10 Gyr (arXiv 2209.08100).
+- **Binary evaporation GAIA** - Constraints from the disruption of Gaia wide binaries by EDOs over 10 Gyr (arXiv 2209.08100).
 
-- **Binary survival** - Constraints from the survival of Gaia wide binaries against perturbations by EDOs (arXiv 2404.18099).
+- **Binary survival GAIA** - Constraints from the survival of Gaia wide binaries against perturbations by EDOs (arXiv 2404.18099).
+
+- **Binary evaporation Dwarf Galaxies** - Constraints from the survival of wide binaries in ultra-faint dwarf galaxies (arXiv:2607.18185).
 
 - **CMB accretion** - Constraints from baryonic accretion onto EDOs altering the recombination history and CMB (arXiv 2403.13072).
 
